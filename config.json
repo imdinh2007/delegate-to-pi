@@ -1,0 +1,56 @@
+{
+  "allowed_providers": [
+    "opencode-go"
+  ],
+  "default_model": "deepseek-v4.1-flash",
+  "allowed_models": [
+    "opencode-go/deepseek-v4.1-flash"
+  ],
+  "blocked_patterns": [
+    "antigravity",
+    "google-gemini-cli",
+    "oauth-personal",
+    "cloudcode-pa",
+    "cloudcode",
+    "google-antigravity",
+    "gemini-cli-oauth",
+    "google-oauth",
+    "gemini-oauth"
+  ],
+  "scrub_env_allowlist": [
+    "PATH",
+    "HOME",
+    "USER",
+    "SHELL",
+    "LANG",
+    "TERM",
+    "XDG_CONFIG_HOME",
+    "PONYTAIL_DEFAULT_MODE",
+    "PONYTAIL_QUIET_STARTUP"
+  ],
+  "optional_secret_env_vars": [
+    "OPENCODE_API_KEY"
+  ],
+  "blocked_env_prefixes": [
+    "ANTIGRAVITY_",
+    "GOOGLE_",
+    "GEMINI_",
+    "CLOUDCODE_"
+  ],
+  "blocked_env_patterns": [
+    "_TOKEN",
+    "_OAUTH"
+  ],
+  "default_thinking": "medium",
+  "timeout_seconds": 480,
+  "idle_timeout_seconds": 150,
+  "active_grace_seconds": 60,
+  "replace_trigger_bytes": 4096,
+  "max_snippet_bytes": 800,
+  "max_concurrency": 3,
+  "retention_days": 14,
+  "max_retained_runs": 100,
+  "model_cache_ttl_seconds": 86400,
+  "pi_binary": "pi",
+  "state_dir": ".state"
+}
